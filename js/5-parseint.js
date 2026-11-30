@@ -3,7 +3,7 @@
 
 const numero1 = parseInt(prompt("Ingresa un numero"))
 
-const numero2 = parseInt(prompt("Ingresa un numero"))
+const numero2 = parseInt(prompt("Ingresa un numero para sumar"))
 
-const resultado = parseInt(alert(numero1 + numero2))
+alert(numero1 + numero2)
 
